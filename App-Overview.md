@@ -22,6 +22,8 @@
 ## Tasks 
 - Schrifterkennung testen
 - Korrektur testen (Lösungen vs Übung als LateX/Schrift)
+- Flutter App Setup (inkl. Icons, Theme, etc) 
+- Backend Setup
 
 
 ## Flutter-Seite
@@ -47,9 +49,11 @@
 - Datenbank
 - handwriting OCR
 - Python Backend (Django)
-	- Login / Registration
-	- getUserInfo
-	- 
+	- Authentication - Login / Registration
+	- Datenendpoints (History / Stats, Aufgaben, Erklärungen, Zeichenkram, Korrektur)
+	- Post Korrektur
+          - Umwandlung Schrift => LateX(?)
+          - GPT Anfrage      
 
 ## Ideen
 - Mathefußball
